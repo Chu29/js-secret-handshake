@@ -3,3 +3,58 @@
   padding: 0;
   box-sizing: border-box;
 }
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Poppins, sans-serif;
+}
+
+main {
+  background-color: #f7f8fc;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 550px;
+  padding: 0 20px 20px;
+  position: relative;
+}
+
+header {
+  text-align: center;
+  padding-top: 10px;
+  border-bottom: 1px solid #fff;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.output {
+  font-weight: bolder;
+  text-align: center;
+  padding: 20px;
+}
+
+.input {
+  font-family: Poppins, sans-serif;
+  outline: none;
+  height: 50px;
+  padding: 0 5px;
+}
+
+.btn {
+  text-align: center;
+  font-size: 1rem;
+  font-weight: bolder;
+  padding: 20px 0;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  background: linear-gradient(to right, #6a3093, #a044ff);
+  cursor: pointer;
+}
