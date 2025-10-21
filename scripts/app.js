@@ -22,7 +22,7 @@ const toBinary = (number) => {
   return binary
 }
 
-//display message
+// display message
 const displayMsg = () => {
   const binaryNum = toBinary(Number(input.value)) // convert input to binary
   const arrBin = binaryNum.split('') // split the binaryNum and store into an array arrBin
