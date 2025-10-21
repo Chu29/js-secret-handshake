@@ -21,3 +21,27 @@ const toBinary = (number) => {
   }
   return binary
 }
+
+//display message
+const displayMsg = () => {
+  const binaryNum = toBinary(Number(input.value)) // convert input to binary
+  const arrBin = binaryNum.split('') // split the binaryNum and store into an array arrBin
+  console.log(arrBin)
+  const reverseArrBIn = arrBin.reverse()
+  const message = []
+
+  for (let index = 0; index < reverseArrBIn.length; index++) {
+    if (index < secretMessages.length && binaryNum[index] === '1') {
+      message.push(secretMessages[index].message)
+    }
+  }
+
+  // if the number contains '10000'
+  if (binaryNum.length >= 5 && binaryNum[binaryNum.length - 5] === '1') {
+    message.reverse()
+  }
+
+  output.innerHTML = `[${message.join(',')}]`
+}
+
+shakeHandsBtn.addEventListener('click', displayMsg)
